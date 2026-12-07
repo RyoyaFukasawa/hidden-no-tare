@@ -4,11 +4,7 @@ PR を出すエージェントに、必要なときだけ Why を書かせる。
 
 ## 導入
 
-Claude Code にプラグインを入れる。
-
-```text
-/plugin install pr-why --marketplace RyoyaFukasawa/hidden-no-tare
-```
+[`skills/pr-why`](skills/pr-why) のフォルダを、使っているエージェントのスキルのフォルダに置く（例: `~/.claude/skills/`、`~/.cursor/skills/`）。全プロジェクトで使うなら、ユーザー単位のフォルダに1回置けばよい。
 
 [`pr-why.md`](pr-why.md) の1行を、利用側の `AGENTS.md` に貼る。理由は PR の本文から読むので、`gh` が要る。
 
