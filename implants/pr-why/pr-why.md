@@ -2,11 +2,12 @@
 
 `## Why` は、差分から理由が読めないときだけ書く。
 
-PR を出す前に、最近の判断を戻していないか確かめる。`BASE` は PR の向き先にする（`origin/main`、`origin/develop` など）。
+PR を出す前に、今回消したり書き換えたりした行を入れた PR を出す。引数は PR の向き先にする（`origin/main`、`origin/develop` など）。
 
 ```sh
-BASE=origin/main
-git log --first-parent --since=30.days --format='%h %s' "$BASE" -- $(git diff --name-only "$BASE"...HEAD)
+scripts/related-prs.sh origin/main
 ```
 
-出てきた PR の判断を変えるなら、`## Why` を書く。戻すときも、別のやり方に置き換えるときも同じ。上に足すだけなら書かない。理由が会話に無ければ、ユーザーに聞く。聞けないときは推測せず、`理由未記入（#N の判断を変えている）` と書く。
+出てきた PR の理由は `gh pr view <番号> --json body` で読む。
+
+取得した以前の PR に書かれた理由と今回の変更が両立しないなら、`## Why` を書く。上に足すだけ、その理由の範囲で調整するだけなら書かない。理由が会話に無ければ、ユーザーに聞く。聞けないときは推測せず、`理由未記入（#N の理由と両立しない）` と書く。
