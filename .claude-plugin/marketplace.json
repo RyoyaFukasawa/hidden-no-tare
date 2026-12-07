@@ -1,0 +1,13 @@
+{
+  "name": "hidden-no-tare",
+  "owner": {
+    "name": "RyoyaFukasawa"
+  },
+  "plugins": [
+    {
+      "name": "pr-why",
+      "source": "./implants/pr-why",
+      "description": "PR を出す前に、今回の変更が以前の PR の理由と両立するかを確かめ、必要なときだけ Why を書かせる。"
+    }
+  ]
+}

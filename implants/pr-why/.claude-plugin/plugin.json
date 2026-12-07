@@ -1,0 +1,9 @@
+{
+  "name": "pr-why",
+  "version": "0.1.0",
+  "description": "PR を出す前に、今回の変更が以前の PR の理由と両立するかを確かめ、必要なときだけ Why を書かせる。",
+  "author": {
+    "name": "RyoyaFukasawa"
+  },
+  "repository": "https://github.com/RyoyaFukasawa/hidden-no-tare"
+}
