@@ -4,7 +4,7 @@ PR を出すエージェントに、必要なときだけ Why を書かせる。
 
 ## 導入
 
-[`pr-why.md`](pr-why.md) の中身を、利用側の `AGENTS.md` か `CLAUDE.md` に貼る。
+[`pr-why.md`](pr-why.md) の中身を、利用側の `AGENTS.md` に貼る。
 
 ## なぜか
 
