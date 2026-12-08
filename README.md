@@ -4,6 +4,7 @@
 
 ## Principles
 
+- [人が見る前提を捨てる](principles/drop-the-review-assumption.md)
 - [ハーネス原則](principles/harness.md)
   - [ADR を docs で管理しない](principles/harness/no-adr.md)
 
