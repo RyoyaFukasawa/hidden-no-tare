@@ -4,8 +4,6 @@
 
 考えてきた原則や skill をまとめた読み物です。
 
-現場で繰り返し考えてきたことを、原則として残しています。
-
 ## Principles
 
 - [ハーネス原則](principles/harness.md)
