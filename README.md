@@ -11,6 +11,10 @@
 - [ハーネス原則](principles/harness.md)
   - [ADR を docs で管理しない](principles/harness/no-adr.md)
 
+## Guides
+
+- [pstack の導入](guides/pstack.md)
+
 ## Implants
 
 プロジェクトに埋め込んで使う部品。
