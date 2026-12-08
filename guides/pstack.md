@@ -43,3 +43,11 @@
 
 - いつ: 何かを学んだ作業の直後
 - 効果: その会話の教訓のうち、次の作業に効くものだけが、スキルの改善案になる
+
+## Grok Bot で使うなら
+
+### [Dr Eggbot](https://x.ai/bot/93gOz3op1UQdBdbekQFLK)
+
+- いつ: Grok Bot で pstack を使い始めるとき。自分の bot 一覧に加え、エンジニア役の bot を作ってもらう
+- 効果: 作られた bot は、コードを書くとき自動で pstack を使う。毎回 `/poteto-mode` と打たなくてよくなる
+- 作った bot に `/create-verification-skill` を実行させ、`/maintain-verification-skill` を毎日回す routine も設定させる
