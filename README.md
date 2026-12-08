@@ -1,7 +1,5 @@
 # Hidden no Tare
 
-## まえがき
-
 考えてきた原則や skill をまとめた読み物です。
 
 ## Principles
