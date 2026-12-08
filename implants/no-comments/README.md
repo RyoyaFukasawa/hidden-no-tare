@@ -18,7 +18,7 @@
 
 SpaceXAI の Grok Bot チームは、コメントの約99%を lint で禁止している。出典は Lauren Tan の講演「All Code Is Slop (Except Mine)」（https://www.youtube.com/watch?v=O_zcc6Xl12g）。
 
-これは [ハーネス原則の第4条](../../principles/harness.md#4-文章で縛る前に速いフィードバックと仕組みで縛る)「文章で縛る前に、速いフィードバックと仕組みで縛る」である。コメントを書くな、と文章で足す前に、lint が落とす。
+これは [ハーネス原則の第4条](../../principles/harness.md#4-文章で縛る前に速いフィードバックと仕組みで縛る)「文章で縛る前に速いフィードバックと仕組みで縛る」である。コメントを書くな、と文章で足す前に、lint が落とす。
 
 ## 導入
 
