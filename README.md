@@ -1,4 +1,4 @@
-# hidden-no-tare
+# Hidden no Tare
 
 ## まえがき
 
