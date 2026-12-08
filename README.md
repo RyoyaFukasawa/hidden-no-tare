@@ -9,7 +9,7 @@
 ## Principles
 
 - [ハーネス原則](principles/harness.md)
-- [ADR を docs で管理しない](principles/no-adr.md)
+  - [ADR を docs で管理しない](principles/harness/no-adr.md)
 
 ## Guides
 
