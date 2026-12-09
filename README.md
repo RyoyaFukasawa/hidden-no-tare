@@ -4,10 +4,15 @@
 
 ## Principles
 
+### 開発
+
 - [人が見る前提を捨てる](principles/drop-the-review-assumption.md)
-- [システムから入る](principles/start-from-a-system.md)
 - [ハーネス原則](principles/harness.md)
   - [ADR を docs で管理しない](principles/harness/no-adr.md)
+
+### ビジネス
+
+- [システムから入る](principles/start-from-a-system.md)
 
 ## Guides
 
