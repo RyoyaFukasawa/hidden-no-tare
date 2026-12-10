@@ -9,7 +9,7 @@
 - [人が見る前提を捨てる](principles/drop-the-review-assumption.md)
 - [ハーネス原則](principles/harness.md)
   - [ADR を docs で管理しない](principles/harness/no-adr.md)
-- [bot に任せる。あなたはフィクサー。](principles/you-are-the-fixer.md)
+  - [bot に任せる。あなたはフィクサー。](principles/you-are-the-fixer.md)
 
 ### ビジネス
 
