@@ -9,6 +9,7 @@
 - [人が見る前提を捨てる](principles/drop-the-review-assumption.md)
 - [ハーネス原則](principles/harness.md)
   - [ADR を docs で管理しない](principles/harness/no-adr.md)
+- [作った bot の設定を毎日見る](principles/check-bot-settings-daily.md)
 
 ### ビジネス
 
