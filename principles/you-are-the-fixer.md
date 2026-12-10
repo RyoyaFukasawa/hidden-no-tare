@@ -4,7 +4,7 @@
 
 ## bot の作成
 
-[Dr Eggbot](../guides/pstack.md#dr-eggbot) v2 を使用して以下の bot をプロジェクトごとに雇う
+[Dr Eggbot v2](https://x.ai/bot/rJW52lmFLtCvy2tSHcIag) を使用して以下の bot をプロジェクトごとに雇う
 
 - Doorman（ドアマン）
   ドアマンはあなたからの依頼を受けて、開発やバグの修正などの入口となる存在である。
