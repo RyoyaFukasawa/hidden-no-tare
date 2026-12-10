@@ -1,6 +1,6 @@
 # コメントを禁止する
 
-ソースコードのコメントを、ESLint（flat config、v9）で落とす。パッケージ名は `eslint-plugin-no-comments`。`implants` は、プロジェクトへ Git 依存で入れて使う部品である。
+ソースコードのコメントを、ESLint（flat config、v9 か v10）で落とす。パッケージ名は `eslint-plugin-no-comments`。`implants` は、プロジェクトへ Git 依存で入れて使う部品である。
 
 ## 止めるもの
 
