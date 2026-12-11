@@ -7,4 +7,6 @@
 
 命名: 入口役は「<Project> Doorman」、メンテ役は「<Project> Cleaner」、管理役（bot の設定を main と比べて直す役）は「<Project> Fixer」。
 
+フォルダ名: bot の名前を小文字にし、空白をハイフンに替える。表示名はそのまま残す。例: フォルダ `hidden-no-fixer` は bot「Hidden no Fixer」。
+
 main に入った内容を実際の bot に反映するのは Hidden no Fixer。記憶や接続の秘密は置かない。
